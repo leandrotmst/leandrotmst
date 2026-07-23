@@ -8,7 +8,7 @@
 
 ## 👨‍💻 Sobre mim
 
-Olá! Me chamo Leandro, tenho 18 anos. Sou estudante de **Engenharia de Software pela PUCPR** e atuo como desenvolvedor fullstack, com foco em tecnologias como **Python**.
+Olá! Me chamo Leandro, tenho 18 anos. Sou estudante de **Engenharia de Software pela PUCPR** e atuo como desenvolvedor QA, com foco em automações com **Python** e infraestrutura de redes.
 
 ---
 
