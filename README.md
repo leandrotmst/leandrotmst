@@ -1,6 +1,6 @@
 <h1 align="center">Leandro Tomasetto</h1>
 
-- 🌱 Python (Django, SQL), HTML, CSS, JavaScript, C++
+- 🌱 Python, Django, Selenium, SQL, HTML, CSS, JavaScript, C++
 - 🤔 Sou fluente em inglês
 - 💬 Ask me about ...
 
