@@ -8,7 +8,7 @@
 
 ## 👨‍💻 Sobre mim
 
-Olá! Me chamo Leandro, tenho 18 anos. Sou estudante de **Engenharia de Software pela PUCPR** e atuo como desenvolvedor QA, com foco em automações com **Python** e infraestrutura de redes.
+Olá! Me chamo Leandro, tenho 19 anos. Sou estudante de **Engenharia de Software pela PUCPR** e atuo como desenvolvedor QA, com foco em automações com **Python** e infraestrutura de redes.
 
 ---
 
